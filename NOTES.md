@@ -11,6 +11,8 @@
 
 ## Log
 ### 2026-12-06
+Desktop material in `OneDrive/Bureaublad/Projects/Next/Project-RGB-Matrix` and `OneDrive/Bureaublad/Projects/Project-RGB-Matrix` was not copied into this repo in HobbyProjectOverview phase 5d (public repo, and the material is mostly saved third-party pages and photos). It stays on the desktop.
+
 NOTES.md created; the summary moved here from TODO.md (HobbyProjectOverview phase 5b).
 
 ### 2026-11-14
