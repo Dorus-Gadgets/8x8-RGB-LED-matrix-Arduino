@@ -1,10 +1,7 @@
 # TODO
 
-- **8x8 RGB LED matrix**: an Arduino-driven 8x8 RGB LED matrix: links, example code and a PCB design.
-- Status (2026-11-22): archive, uploaded 2019-04-10; no work since.
-- Open: nothing tracked.
-- Next: none; kept as history.
-- Details: README.md.
+Claude's capture list. Status and next steps live in NOTES.md.
 
 Claude's own capture list - things noticed while working but not in scope to
 fix in the moment. Checked off when fixed, not deleted.
+- [ ] Desktop material in `OneDrive/Bureaublad/Projects/Next/Project-RGB-Matrix` and `OneDrive/Bureaublad/Projects/Project-RGB-Matrix` stays on the desktop (not copied in phase 5d: public repo, and the material is mostly saved third-party pages and photos). Decide whether to link it from the README or copy own material.
